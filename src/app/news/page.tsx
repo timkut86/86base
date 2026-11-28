@@ -7,11 +7,12 @@ export const metadata: Metadata = {
   title: "News - 86base",
   description: "",
 };
+export const instant = false
 export default async function News() {
-    'use cache'
+    //'use cache'
     try{
         const result = await pool.query<NewsIF>(
-            'SELECT * FROM _86base_news ORDER BY id'
+            'SELECT * FROM _86base_news ORDER BY id DESC'
         );
         const news = result.rows;
         return (<>

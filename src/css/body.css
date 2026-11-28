@@ -45,3 +45,12 @@ li::before{
     content: "*";
     margin-right: 24px;
 }
+input{
+    height: 38px;
+    border-radius: 19px;
+    background-color: var(--t_background);
+    box-shadow: var(--shadow);
+    padding: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+}

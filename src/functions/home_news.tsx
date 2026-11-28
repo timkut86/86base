@@ -2,11 +2,12 @@ import { pool } from "../../lib/db";
 import NewsIF from "@/entities/news";
 import Link from "next/link"
 import { Card1 } from "./cards"
+export const instant = false
 export default async function Home_news(){
-    'use cache'
+    //'use cache'
     try{
         const result = await pool.query<NewsIF>(
-            'SELECT * FROM _86base_news ORDER BY id'
+            'SELECT * FROM _86base_news ORDER BY id DESC'
         );
         const news = result.rows;
         return(<>
