@@ -2,10 +2,10 @@
 
 import { cookies } from 'next/headers'
 
-export async function createSession(userId: string) {
+export async function createSession(session_id: string) {
   const cookieStore = await cookies()
 
-  cookieStore.set('session_id', userId, {
+  cookieStore.set('session_id', session_id, {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
     sameSite: 'lax',

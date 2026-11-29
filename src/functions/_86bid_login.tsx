@@ -17,10 +17,13 @@ export default function _86BID_login(){
 
         const formData = new FormData(form)
 
+        const session = crypto.randomUUID()
+
         const data = {
             name: formData.get('name'),
             secondname: formData.get('secondname'),
-            password: formData.get('password')
+            password: formData.get('password'),
+            session: session
         }
 
         try {
@@ -36,10 +39,12 @@ export default function _86BID_login(){
 
             if (!response.ok) {
                 setMessage(result.error)
-                return
+                createSession(session)
+                return result.id
             }
 
             setMessage('Successfully saved!')
+            
 
         } catch (error) {
             console.error(error)

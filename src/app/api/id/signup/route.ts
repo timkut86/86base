@@ -4,7 +4,7 @@ export async function POST(request: Request) {
     try {
         const body = await request.json()
 
-        const { name, secondname, password } = body
+        const { name, secondname, password, session } = body
 
         // Validate input
         if (
@@ -23,19 +23,16 @@ export async function POST(request: Request) {
 
         // Insert data into PostgreSQL
         const result = await pool.query(
-            `INSERT INTO users (name, second_name, password)
-             VALUES ($1, $2, crypt($3, gen_salt('bf', 10)))
-             RETURNING *`,
-            [name.trim(), secondname.trim(), password.trim()]
+            `INSERT INTO users (name, secondname, password, sessions)
+             VALUES ($1, $2, crypt($3, gen_salt('bf', 10)), ARRAY[$4])
+             RETURNING id`,
+            [name.trim(), secondname.trim(), password.trim(), session]
         )
-
-        return Response.json(
-            {
-                message: 'ID created successfully!',
-                contact: result.rows[0]
-            },
-            { status: 201 }
-        )
+        const newId = result.rows[0].id
+        return Response.json({
+            message: 'Contact created successfully!',
+            id: newId
+        })
 
     } catch (error) {
         console.error(error)
