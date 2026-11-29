@@ -6,5 +6,5 @@ export const metadata: Metadata = {
   description: "",
 };
 export default function Account(){
-    return <_86BID_login/>
+    return <_86bid_page/>
 }
