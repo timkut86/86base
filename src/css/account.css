@@ -190,8 +190,6 @@
         margin-top: 32px;
         display: flex;
         flex-direction: column;
-        justify-content: flex-start;
-        align-items: flex-start;
         background-color: var(--t_background);
         box-shadow: var(--shadow);
         border-radius: var(--br_);
@@ -209,8 +207,8 @@
             margin-top: 16px;
         }
         .btn{
-            align-self: flex-end;
-            justify-self: flex-end;
+            width: 100%;
+            margin-bottom: 16px;
         }
         img{
             align-self: center;
