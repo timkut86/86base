@@ -40,7 +40,6 @@ export default function _86BID_login(){
             }
 
             setMessage('Successfully saved!')
-            createSession()
 
         } catch (error) {
             console.error(error)

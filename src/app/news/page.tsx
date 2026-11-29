@@ -12,7 +12,7 @@ export default async function News() {
     //'use cache'
     try{
         const result = await pool.query<NewsIF>(
-            'SELECT * FROM _86base_news ORDER BY id DESC'
+            'SELECT * FROM news ORDER BY id DESC'
         );
         const news = result.rows;
         return (<>
