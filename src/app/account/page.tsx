@@ -5,6 +5,10 @@ export const metadata: Metadata = {
   title: "Your ID",
   description: "",
 };
+import { session_data } from "../api/id/session";
 export default function Account(){
-    return <_86bid_page/>
+    if(session_data.toString() == `["NO"]`){
+      return <_86BID_login/>
+    }
+    else return <_86bid_page/>
 }

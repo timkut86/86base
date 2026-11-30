@@ -39,9 +39,9 @@ export default function _86BID_login(){
 
             if (!response.ok) {
                 setMessage(result.error)
-                createSession(session)
-                return result.id
             }
+            createSession(session.toString(), result.id.toString())
+            return result.id
 
             setMessage('Successfully saved!')
             

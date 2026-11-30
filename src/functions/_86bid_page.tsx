@@ -1,6 +1,7 @@
 'use client'
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
+
 export default function _86bid_page(){
     const [apm_page, set_apmp] = useState([{display: `flex`}, {display: `none`}, {display: `none`}, {display: `none`}, {display: `none`}])
     function changeTo1(){
@@ -37,7 +38,7 @@ export default function _86bid_page(){
                         <div className="apm1_user">
                             <img src="/icons/profile_default.png"/>
                             <div className="apm1_user_text">
-                                <p className="fw5">User1234567890</p>
+                                <p className="fw5"></p>
                                 <p className="fw4">#1234567890</p>
                             </div>
                         </div>
