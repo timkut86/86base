@@ -20,7 +20,7 @@ import Nav from "@/functions/nav";
 import Loading from "./loading";
 import Footer from "@/functions/footer";
 
-import { session_data } from "./api/id/session";
+import session_data from "./api/id/session";
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   session_data()

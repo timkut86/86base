@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
-import _86bid_page from "@/functions/_86bid_page";
+import { redirect } from 'next/navigation'
 import _86BID_login from "@/functions/_86bid_login";
+import Loading from "../loading";
 export const metadata: Metadata = {
   title: "Your ID",
   description: "",
 };
-import { session_data } from "../api/id/session";
-export default function Account(){
-    if(session_data.toString() == `["NO"]`){
-      return <_86BID_login/>
+import session_data from "../api/id/session";
+import { Suspense } from "react";
+export default async function Account(){
+    const data = await session_data()
+    if(data == null){
+      return <Suspense  fallback={<Loading/>}><_86BID_login/></Suspense>
     }
-    else return <_86bid_page/>
+    else redirect('/account/home')
 }
