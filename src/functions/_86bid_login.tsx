@@ -4,6 +4,7 @@ import Link from "next/link"
 import Loading from "@/app/loading";
 import { useState, type FormEvent } from "react";
 import { createSession } from "@/app/api/id/session";
+import { redirect } from "next/navigation";
 export default function _86BID_login(){
     const [child, setChild] = useState(_86BID_start)
     const [message, setMessage] = useState('')
@@ -41,6 +42,7 @@ export default function _86BID_login(){
                 setMessage(result.error)
             }
             createSession(session.toString(), result.id.toString())
+            redirect('/account/home')
             return result.id
 
             setMessage('Successfully saved!')
@@ -51,6 +53,45 @@ export default function _86BID_login(){
             setMessage('Failed to connect to the server')
         }
 
+    }
+    async function handleSubmit_login(
+        event: FormEvent<HTMLFormElement>
+    ){
+        event.preventDefault()
+
+        const form = event.currentTarget
+
+        const formData = new FormData(form)
+
+        const data = {
+            id: formData.get('id'),
+            password: formData.get('password'),
+        }
+
+        try {
+            const response = await fetch('/api/id/login', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(data)
+            })
+
+            const result = await response.json()
+
+            if (!response.ok) {
+                setMessage(result.error)
+            }
+            createSession(result.user.session.toString(), result.user.id.toString())
+            redirect('/account/home')
+
+            setMessage('Successfully saved!')
+            
+
+        } catch (error) {
+            console.error(error)
+            setMessage('Failed to connect to the server')
+        }
     }
 
     return child
@@ -84,10 +125,14 @@ export default function _86BID_login(){
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
                         <h2 className="fw5">Log in</h2>
-                        <input className="fw4" type="text" placeholder="Your ID"/>
+                        <form onSubmit={handleSubmit_login}>
+                            <input className="fw4" name="id" type="text" placeholder="Your ID"/>
+                            <input className="fw4" name="password" type="password" placeholder="Password" style={{marginTop: '0px'}}/>
+                            <p className="fw4 fred">Incorrect password</p>
+                            <button className="btn" type="submit">Log in</button>
+                        </form>
                         <p className="fw4">Don't have an ID?</p>
                         <button className="_86BID_login_main_btn" onClick={setChild_1}>Sign up</button>
-                        <button className="btn">Next</button>
                     </div>
                 </Suspense>
             </div>

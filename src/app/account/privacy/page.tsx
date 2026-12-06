@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Privacy",
   description: "",
 }; 
+import signoutfromalldevices from "@/app/api/id/signoutfromalldevices";
 
 import { redirect } from "next/navigation";
 import session_data from "@/app/api/id/session";
@@ -45,7 +46,9 @@ export default async function Personal_info(){
                         <div className="apm_string apms2">
                             <p className="fw5">Hide my name and photo in my reviews</p>
                         </div>
-                        <h2 className="fw5 apm_">Your devices</h2>
+                        <h2 className="fw5 apm_">Sign out from all devices</h2>
+                        <p className="apm_">Signs you out from all devices except your</p>
+                        <button className="apm_" onClick={signoutfromalldevices}>Sign out</button>
                     </div>
                 </div>
             </div>

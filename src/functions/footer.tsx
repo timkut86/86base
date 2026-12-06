@@ -10,7 +10,6 @@ export default function Footer(){
             <div className="footer_part_2">
                 <Link className="btn "href="about">About</Link>
                 <Link className="btn "href="terms">Terms</Link>
-                <Link className="btn "href="privacy">Privacy</Link>
                 <Link className="btn "href="news">News</Link>
                 <Link className="btn "href="services">Services</Link>
                 <Link className="btn "href="account">Your ID</Link>

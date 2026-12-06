@@ -20,6 +20,7 @@ export async function createSession(session_id: string, id: string) {
   })
 }
 export default async function session_data(){
+  'use cache: private'
   const cookieStore = await cookies()
   const session = cookieStore.get('session_id')
   const id = cookieStore.get('86bid')
@@ -40,7 +41,5 @@ export default async function session_data(){
       }
     }
   }
-  cookieStore.delete('session_id')
-  cookieStore.delete('86bid')
   return null
 }

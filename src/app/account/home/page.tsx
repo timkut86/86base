@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Your ID",
   description: "",
 };
+import signout from "@/app/api/id/signout";
 import Link from "next/link"; 
 
 import { redirect } from "next/navigation";
@@ -69,13 +70,13 @@ export default async function Home(){
                             </div>
                             <img src="/icons/light_theme/Arrow right.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Arrow right.svg" className="dt apm1_button_image"/>
                         </Link>
-                        <Link className="btn apm1_button" href='/account/sign-out'>
+                        <button className="btn apm1_button" onClick={signout}>
                             <img src="/icons/light_theme/Log out.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Log out.svg" className="dt apm1_button_image"/>
                             <div className="apm1_button_text">
                                 <p className="fw5">Sign out</p>
                                 <p className="fw4">Sign out from all 86B services</p>
                             </div>
-                        </Link>
+                        </button>
                     </div>
                 </div>
             </div>
