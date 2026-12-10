@@ -10,7 +10,7 @@ footer{
         margin-right: 32px;
         width: 30%;
         img{
-            aspect-ratio: 4/1;
+            aspect-ratio: 5/1;
             width: 192px;
             margin-bottom: 24px;
         }
@@ -40,6 +40,12 @@ footer{
             margin-top: 48px;
             flex-wrap: wrap;
             margin-right: 0;
+            div{
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
         }
         .footer_part_2{
             justify-content: center;

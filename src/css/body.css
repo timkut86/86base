@@ -22,8 +22,7 @@ main{
 .line{
     width: calc(100% - 48px);
     max-width: calc(1000px - 48px);
-    height: 1px;
-    border: 1px solid var(--neutral);
+    box-shadow: 0 0 0px 1px rgba(128, 128, 128, 0.2);
 }
 .text_1{
     display: flex; 

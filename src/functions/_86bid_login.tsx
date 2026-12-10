@@ -81,11 +81,12 @@ export default function _86BID_login(){
 
             if (!response.ok) {
                 setMessage(result.error)
+                console.log(result.error)
+                return
             }
             createSession(result.user.session.toString(), result.user.id.toString())
             redirect('/account/home')
 
-            setMessage('Successfully saved!')
             
 
         } catch (error) {
@@ -128,7 +129,7 @@ export default function _86BID_login(){
                         <form onSubmit={handleSubmit_login}>
                             <input className="fw4" name="id" type="text" placeholder="Your ID"/>
                             <input className="fw4" name="password" type="password" placeholder="Password" style={{marginTop: '0px'}}/>
-                            <p className="fw4 fred">Incorrect password</p>
+                            <p className="fw4 fred">{message}</p>
                             <button className="btn" type="submit">Log in</button>
                         </form>
                         <p className="fw4">Don't have an ID?</p>
@@ -145,7 +146,6 @@ export default function _86BID_login(){
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
                         <h2 className="fw5">Sign up</h2>
-                        <p className="fw4">What's your name</p>
                         <form onSubmit={handleSubmit_signup}>
                             <input className="fw4" type="text" name="name" placeholder="Your name"/>
                             <input className="fw4" type="text" name="secondname" placeholder="Your second name (Additionally)" style={{marginTop: '-8px'}}/>

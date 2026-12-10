@@ -4,7 +4,7 @@ export default function Footer(){
         <div className="line"></div>
         <footer>
             <div className="footer_part_1">
-                <img src="/logos/logo2.png"/>
+                <div><img src="/logos/logo2.png"/></div>
                 <p>@2027 timkut86<br></br>All rights reserved</p>
             </div>
             <div className="footer_part_2">

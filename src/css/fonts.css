@@ -1,6 +1,6 @@
 @font-face {
-    font-family: "Noto Sans";
-    src: url('../fonts/Noto_Sans/NotoSans.ttf');
+    font-family: "Inter";
+    src: url('../fonts/Inter/Inter-VariableFont_opsz\,wght.ttf');
 }
 @font-face{
   font-family: "Limelight";
@@ -19,7 +19,7 @@
     src: url('../fonts/IBM_Plex_Mono/IBMPlexMono-Medium.ttf');
 }
 *{
-    font-family: "Noto Sans";
+    font-family: "Inter";
 }
 .ROOM-m{
   font-family: "IBM Plex Mono M";
