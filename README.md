@@ -1,5 +1,5 @@
-<div class = "logo" style = "display: flex; justify-content: center; margin-bottom: 24px">
-    <img src="public/logos/logo2.png" style="max-width: 400px"/>
+<div class = "logo" style = "display: flex; justify-content: center; margin-bottom: 24px" style="max-width: 400px">
+    <img src="public/logos/logo2.png"/>
 </div>
 <br>
 <img src="title.svg" width="100%" alt="Styled Header" />
