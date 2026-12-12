@@ -3,6 +3,6 @@ export const metadata: Metadata = {
   title: "86base Card",
   description: "",
 };
-export default function _86B_Card(){
+export default function _86Bcard(){
     return
 }
