@@ -1,7 +1,7 @@
 
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Privacy",
+  title: "Your Privacy",
   description: "",
 }; 
 import signoutfromalldevices from "@/app/api/id/signoutfromalldevices";
@@ -15,6 +15,7 @@ export default async function Personal_info(){
     if(data == null){
         redirect('/account')
     }
+    else if (data.finished == "FALSE") redirect('/account/signedin')
     return(<>
         <main>
             <h2 className="fw5 title"></h2>

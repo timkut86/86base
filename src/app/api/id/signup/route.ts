@@ -25,13 +25,12 @@ export async function POST(request: Request) {
         const result = await pool.query(
             `INSERT INTO users (name, secondname, password, sessions)
              VALUES ($1, $2, crypt($3, gen_salt('bf', 10)), ARRAY[$4])
-             RETURNING id`,
+             RETURNING id, name`,
             [name.trim(), secondname.trim(), password.trim(), session]
         )
-        const newId = result.rows[0].id
         return Response.json({
-            message: 'Contact created successfully!',
-            id: newId
+            name: result.rows[0].name,
+            id: result.rows[0].id
         })
 
     } catch (error) {

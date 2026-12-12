@@ -3,7 +3,7 @@ import { redirect } from 'next/navigation'
 import _86BID_login from "@/functions/_86bid_login";
 import Loading from "../loading";
 export const metadata: Metadata = {
-  title: "Your ID",
+  title: "Signing in to an 86base ID",
   description: "",
 };
 import session_data from "../api/id/session";
@@ -13,5 +13,6 @@ export default async function Account(){
     if(data == null){
       return <Suspense  fallback={<Loading/>}><_86BID_login/></Suspense>
     }
-    else redirect('/account/home')
+    else if (data.finished != "FALSE") redirect('/account/home')
+    else redirect('/account/signedin')
 }

@@ -60,15 +60,14 @@ export async function POST(request: Request) {
             WHERE id = $2;`,
             [session, user.id]
         )
-        createSession(session, user.id)
+        createSession(session, result.rows[0])
 
         // Return response and save session in cookie
         const response = NextResponse.json({
             message: 'Login successful!',
-            user: {
-                id: user.id,
-                session: session
-            }
+            id: user.id,
+            name: user.name,
+            session: session
         })
 
         return response

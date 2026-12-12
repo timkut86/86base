@@ -37,15 +37,9 @@ export default function _86BID_login(){
             })
 
             const result = await response.json()
-
-            if (!response.ok) {
-                setMessage(result.error)
-            }
-            createSession(session.toString(), result.id.toString())
-            redirect('/account/home')
-            return result.id
-
-            setMessage('Successfully saved!')
+            console.log(result)
+            createSession(session, result)
+            return
             
 
         } catch (error) {
@@ -84,8 +78,7 @@ export default function _86BID_login(){
                 console.log(result.error)
                 return
             }
-            createSession(result.user.session.toString(), result.user.id.toString())
-            redirect('/account/home')
+            createSession(result.session.toString(), result)
 
             
 
@@ -108,9 +101,9 @@ export default function _86BID_login(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main _86BID_login_main_s">
-                        <h2 className="fw5">86BID</h2>
-                        <p className="fw4">You must have 86BID to use 86B services</p>
-                        <div className="_86BID_login_main_s_btns">
+                        <h2 className="fw5">Sign in</h2>
+                        <p className="fw4">Let's get you signed in to an 86BID.</p>
+                        <div className="_86BID_login_main_s_btns" style={{flexWrap: 'wrap'}}>
                             <button className="btn" onClick={setChild_1}>Sign up</button>
                             <button className="btn" onClick={setChild_2}>Log in</button>
                         </div>
@@ -154,37 +147,6 @@ export default function _86BID_login(){
                         </form>
                         <p className="fw4">Alredy have an ID?</p>
                         <button className="_86BID_login_main_btn" onClick={setChild_2}>Log in</button>
-                    </div>
-                </Suspense>
-            </div>
-        </>)
-    }
-    function _86BID_password_page2(){
-        return(<>
-            <div className="_86BID_login">
-                <Suspense fallback={<Loading/>}>
-                    <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
-                    <div className="_86BID_login_main">
-                        <h2 className="fw5">Enter your password</h2>
-                        <input className="fw4" type="text" placeholder="Password" style={{marginTop: '0px'}}/>
-                        <p className="fw4 fred">Incorrect password</p>
-                        <button className="btn">Next</button>
-                    </div>
-                </Suspense>
-            </div>
-        </>)
-    }
-    function _86BID_created(){
-        return(<>
-            <div className="_86BID_login">
-                <Suspense fallback={<Loading/>}>
-                    <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
-                    <div className="_86BID_login_main">
-                        <h2 className="fw5">Your ID created successfully</h2>
-                        <p className="fw4">Here's your ID:</p>
-                        <p className="fw4 it">1234567890</p>
-                        <p className="fw4">Save the ID!</p>
-                        <button className="btn">Next</button>
                     </div>
                 </Suspense>
             </div>

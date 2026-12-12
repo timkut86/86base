@@ -1,7 +1,7 @@
 
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Personal Info",
+  title: "Your Personal Info",
   description: "",
 };
 import Link from "next/link"; 
@@ -14,6 +14,7 @@ export default async function Personal_info(){
     if(data == null){
         redirect('/account')
     }
+    else if (data.finished == "FALSE") redirect('/account/signedin')
     return(<>
         <main>
             <h2 className="fw5 title"></h2>

@@ -191,9 +191,6 @@
         margin-top: 32px;
         display: flex;
         flex-direction: column;
-        background-color: var(--t_background);
-        box-shadow: var(--shadow);
-        border-radius: var(--br_);
         padding: 32px;
         h2{
             font-size: 32px;
@@ -230,5 +227,22 @@
     }
     ._86BID_login_main_s{
         align-items: center;
+    }
+}
+._86BID_login_signedin{
+    text-align: center;
+    img._86BID_login_signedin_img{
+        aspect-ratio: 1/1;
+        width: 200px;
+        margin-top: 48px;
+        margin-bottom: 48px;
+        border-radius: 100%;
+    }
+    h2{
+        font-size: 32px;
+        margin-bottom: 32px;
+    }
+    p{
+        margin-bottom: 32px;
     }
 }

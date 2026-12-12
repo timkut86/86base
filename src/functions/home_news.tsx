@@ -12,7 +12,7 @@ export default async function Home_news(){
         const news = result.rows;
         return(<>
             <div className="section1 home_news">
-                <h2 className="fw5">News</h2>
+                <h2 className="fw6">News</h2>
                 <div className="cards1">
                     {news.slice(0, 3).map((nn) => (
                         <div className="card1 home_news" key={nn.id}>{<Card1 title={nn.title} text={nn.text} btn_text="More" img="/" l=""></Card1>}</div>

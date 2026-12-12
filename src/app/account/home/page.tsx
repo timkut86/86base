@@ -15,6 +15,7 @@ export default async function Home(){
     if(data == null){
         redirect('/account')
     }
+    else if (data.finished == "FALSE") redirect('/account/signedin')
     return(<>
         <main>
             <h2 className="fw5 title"></h2>
