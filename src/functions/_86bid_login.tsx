@@ -37,7 +37,6 @@ export default function _86BID_login(){
             })
 
             const result = await response.json()
-            console.log(result)
             createSession(session, result)
             return
             
