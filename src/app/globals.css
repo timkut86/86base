@@ -20,7 +20,8 @@
     --f_background: rgba(245, 245, 245, 0.7);
     --t_background: rgba(10, 10, 10, 0.7);
     --nav: rgba(5, 5, 5, 0.7);
-    --theme: dark_theme;;
+    --theme: dark_theme;
+    --blureffect: url('../../public/effects/darkblur.png');
   }
 }
 @media(prefers-color-scheme: light){

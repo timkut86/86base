@@ -62,13 +62,23 @@
         }
     }
     #b2{
-        background-color: red;
+        background: black;
     }
     #b3{
-        background-color: yellow;
+        background-color: blue;
     }
     #b4{
-        background-color: green;
+        background: linear-gradient(-45deg, #FFE5CC, #E5FFCC);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        h3{
+            color: #1e1e1e;
+            font-size: 32px;
+            margin-bottom: 16px;
+            text-align: center;
+        }
     }
 }
 .banner_mn_btns{

@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "86base - a timkut86's project",
   description: "",
+  icons: {
+    icon: '/logos/86base_logo1.svg',
+  },
 };
 
 import { Suspense } from "react";
