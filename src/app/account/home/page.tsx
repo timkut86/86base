@@ -1,6 +1,4 @@
 export const instant = false
-import { Suspense } from "react";
-import Loading from "@/app/loading";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Your ID",
