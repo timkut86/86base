@@ -1,5 +1,6 @@
 @import url("../app/globals.css");
 button, .btn{
+    text-align: center;
     font-weight: 500;
     background: var(--t_background);
     box-shadow: none;

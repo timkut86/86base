@@ -1,11 +1,12 @@
+'use cache'
 import Link from "next/link"
-export default function Footer(){
+export default async function Footer(){
     return(<>
         <div className="line"></div>
         <footer>
             <div className="footer_part_1">
                 <div><img src="/logos/logo2.png"/></div>
-                <p>@2027 timkut86<br></br>All rights reserved</p>
+                <p>@{new Date().getFullYear()} timkut86<br></br>All rights reserved</p>
             </div>
             <div className="footer_part_2">
                 <Link className="btn "href="about">About</Link>

@@ -1,3 +1,4 @@
+export const instant = false
 import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "86base - a timkut86's project",

@@ -1,4 +1,4 @@
-
+export const instant = false
 import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "You in 86B Services",

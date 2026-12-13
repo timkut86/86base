@@ -2,6 +2,7 @@
 import { cookies } from 'next/headers'
 import UserIF from '@/entities/user'
 import { pool } from '../../../../lib/db'
+import { cacheLife } from 'next/cache'
 
 export async function createSession(session_id: any, result: any) {
   const cookieStore = await cookies()
@@ -33,7 +34,6 @@ export async function createSession(session_id: any, result: any) {
   })
 }
 export default async function session_data(){
-  //'use cache: private'
   const cookieStore = await cookies()
   const session = cookieStore.get('session_id')?.value.toString()
   const id = cookieStore.get('86bid')?.value.toString()

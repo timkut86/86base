@@ -1,4 +1,4 @@
-
+export const instant = false
 import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Your Personal Info",
@@ -38,7 +38,7 @@ export default async function Personal_info(){
                         <div className="apm_string">
                             <p className="fw5">Name</p>
                             <p className="fw4">{data.name}</p>
-                            <button><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></button>
+                            <Link className="btn" href='/account/changename'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
                         </div>
                         <div className="line"></div>
                         <div className="apm_string">

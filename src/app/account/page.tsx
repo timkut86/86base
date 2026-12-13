@@ -1,3 +1,4 @@
+export const instant = false
 import type { Metadata } from "next";
 import { redirect } from 'next/navigation'
 import _86BID_login from "@/functions/_86bid_login";
