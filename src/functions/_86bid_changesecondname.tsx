@@ -41,7 +41,7 @@ export default function Changesecondname(){
                     <div className="_86BID_login_main">
                         <h2 className="fw5">Change second name</h2>
                         <form onSubmit={rename}>
-                            <input className="fw4" name="name" type="text" placeholder="New name"/>
+                            <input className="fw4" name="name" type="text" placeholder="New second name"/>
                             <p className="fw4">{message}</p>
                             <button className="btn" type="submit">Change</button>
                         </form>

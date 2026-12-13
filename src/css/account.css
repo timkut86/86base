@@ -167,7 +167,7 @@
             width: 100%;
             margin-bottom: 24px;
         }
-        button.apm_{
+        .btn.apm_, button.apm_{
             align-self: flex-start;
             margin-bottom: 16px;
         }
@@ -185,6 +185,9 @@
     align-items: center;
     justify-content: flex-start;
     padding-top: 32px;
+    form p{
+        margin-bottom: 32px;
+    }
     ._86BID_login_main{
         width: 100%;
         max-width: 600px;

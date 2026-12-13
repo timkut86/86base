@@ -67,7 +67,7 @@ export default async function Personal_info(){
                         <p className="apm_">This code can be used once.<br></br>Last generated:</p>
                         <button className="apm_">Generate</button>
                         <h2 className="fw5 apm_">Delete your ID</h2>
-                        <button className="apm_">Delete</button>
+                        <Link className="btn apm_" href="/account/delete">Delete</Link>
                     </div>
                 </div>
             </div>

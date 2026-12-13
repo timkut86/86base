@@ -18,7 +18,7 @@ export async function POST(request: Request) {
             !name.trim()
         ) {
             return NextResponse.json(
-                { error: 'Invalid input' },
+                { message: 'Invalid input' },
                 { status: 400 }
             )
         }
@@ -31,7 +31,7 @@ export async function POST(request: Request) {
             [name, id]
         )
         const response = NextResponse.json({
-            message: 'Renamed',
+            message: 'Renamed to ' + name,
         })
         return response
 
@@ -39,7 +39,7 @@ export async function POST(request: Request) {
         console.error(error)
 
         return NextResponse.json(
-            { error: 'Internal server error' },
+            { message: 'Internal server error' },
             { status: 500 }
         )
     }
