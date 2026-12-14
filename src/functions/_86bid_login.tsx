@@ -140,7 +140,7 @@ export default function _86BID_login(){
                         <h2 className="fw5">Sign up</h2>
                         <form onSubmit={handleSubmit_signup}>
                             <input className="fw4" type="text" name="name" placeholder="Your name"/>
-                            <input className="fw4" type="text" name="secondname" placeholder="Your second name (Additionally)" style={{marginTop: '-8px'}}/>
+                            <input className="fw4" type="text" name="secondname" placeholder="Your second name" style={{marginTop: '-8px'}}/>
                             <input className="fw4" type="text" name="password" placeholder="Password" style={{marginTop: '0px'}}/>
                             <button className="btn" type="submit">Create</button>
                         </form>
