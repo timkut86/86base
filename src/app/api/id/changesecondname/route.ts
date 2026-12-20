@@ -38,6 +38,13 @@ export async function POST(request: Request) {
     } catch (error) {
         console.error(error)
 
+        try{
+            const result = await pool.query(
+                `INSERT INTO reports (text) VALUES ('An error occured, while a second name was changing.')`
+            );
+        }
+        catch(error){}
+
         return NextResponse.json(
             { message: 'Internal server error' },
             { status: 500 }

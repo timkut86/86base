@@ -75,6 +75,13 @@ export async function POST(request: Request) {
     } catch (error) {
         console.error(error)
 
+        try{
+            const result = await pool.query(
+                `INSERT INTO reports (text) VALUES ('An error occured, while logging in.')`
+            );
+        }
+        catch(error){}
+
         return NextResponse.json(
             { error: 'Internal server error' },
             { status: 500 }

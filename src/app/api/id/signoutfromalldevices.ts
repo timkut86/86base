@@ -5,6 +5,7 @@ import { NextResponse } from 'next/server'
 import { refresh } from 'next/cache';
 
 export default async function signoutfromalldevices(){
+    try{
         const cookieStore = await cookies()
         const session_id = cookieStore.get('session_id')?.value
         const _86bid = cookieStore.get('86bid')?.value
@@ -24,4 +25,11 @@ export default async function signoutfromalldevices(){
              [session_id, _86bid]
         )
         refresh()
+    }
+    catch(error){
+            const result = await pool.query(
+                `INSERT INTO reports (text) VALUES ('An error occured, while signing out from all devices.')`
+            );
+            return error
+    }
 }

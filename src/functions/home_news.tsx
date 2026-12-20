@@ -23,6 +23,9 @@ export default async function Home_news(){
         </>)
     }
     catch (error: unknown){
-        return <></>
+        const result = await pool.query(
+            `INSERT INTO reports (text) VALUES ('An error occured, while home page was loading.')`
+        );
+        return error
     }
 }
