@@ -2,6 +2,7 @@ import { pool } from "../../../lib/db";
 import NewsIF from "@/entities/news";
 import { Card1 } from "@/functions/cards";
 import type { Metadata } from "next";
+import Error from "../error";
 export const metadata: Metadata = {
   title: "News - 86base",
   description: "",
@@ -31,6 +32,6 @@ export default async function News() {
         const result = await pool.query(
             `INSERT INTO reports (text) VALUES ('An error occured, while /news page was loading.')`
         );
-        return error
     }
+    return <Error/>
 }
