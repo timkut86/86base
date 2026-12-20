@@ -4,7 +4,8 @@ export async function POST(request: Request) {
     try {
         const body = await request.json()
 
-        const { name, secondname, password, session } = body
+        const { name, secondname, password } = body
+        const session = crypto.randomUUID()
 
         // Validate input
         if (
@@ -30,7 +31,8 @@ export async function POST(request: Request) {
         )
         return Response.json({
             name: result.rows[0].name,
-            id: result.rows[0].id
+            id: result.rows[0].id,
+            session: session
         })
 
     } catch (error) {

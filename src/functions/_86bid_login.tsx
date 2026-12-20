@@ -18,13 +18,10 @@ export default function _86BID_login(){
 
         const formData = new FormData(form)
 
-        const session = crypto.randomUUID()
-
         const data = {
             name: formData.get('name'),
             secondname: formData.get('secondname'),
             password: formData.get('password'),
-            session: session
         }
 
         try {
@@ -37,7 +34,7 @@ export default function _86BID_login(){
             })
 
             const result = await response.json()
-            createSession(session, result)
+            createSession(result.session, result)
             return
             
 
