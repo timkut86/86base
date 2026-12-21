@@ -61,7 +61,7 @@ export default async function Personal_info(){
                         <div className="apm_string">
                             <p className="fw5">Password</p>
                             <p className="fw4"></p>
-                            <button><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></button>
+                            <Link className="btn" href='/account/changepassword'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
                         </div>
                         <h2 className="fw5 apm_">Recovery Code</h2>
                         <p className="apm_">This code can be used once.<br></br>Last generated:</p>
