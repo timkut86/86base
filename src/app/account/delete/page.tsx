@@ -1,7 +1,7 @@
 export const instant = false
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Change second name",
+  title: "Delete 86BID",
   description: "",
 };
 import Link from "next/link"; 

@@ -3,6 +3,7 @@ import { cookies } from 'next/headers'
 import { pool } from "../../../../lib/db";
 import { NextResponse } from 'next/server'
 import { refresh } from 'next/cache';
+import { redirect } from 'next/navigation';
 
 export default async function signoutfromalldevices(){
     try{
@@ -24,7 +25,7 @@ export default async function signoutfromalldevices(){
              WHERE id = $2;`,
              [session_id, _86bid]
         )
-        refresh()
+        redirect('account/home')
     }
     catch(error){
             const result = await pool.query(

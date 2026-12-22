@@ -49,7 +49,7 @@ export default async function Personal_info(){
                         </div>
                         <h2 className="fw5 apm_">Sign out from all devices</h2>
                         <p className="apm_">Signs you out from all devices except your</p>
-                        <button className="apm_" onClick={signoutfromalldevices}>Sign out</button>
+                        <Link href='/account/signoutfromalldevices' className="btn apm_">Sign out</Link>
                     </div>
                 </div>
             </div>

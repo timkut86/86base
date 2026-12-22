@@ -41,7 +41,7 @@ export default async function session_data(){
     if (session == undefined){
       return null
     }
-    const result = await pool.query<UserIF>(
+    const result = await pool.query(
       `SELECT * FROM users WHERE id = $1`,
       [id]
     )
@@ -52,7 +52,9 @@ export default async function session_data(){
           id: result.rows[0].id,
           name: result.rows[0].name,
           secondname: result.rows[0].secondname,
-          finished: cookieStore.get('86bid-finished')?.value.toString()
+          finished: cookieStore.get('86bid-finished')?.value.toString(),
+          recoverycodestatus: result.rows[0].recoverycodestatus,
+          recoverycodegeneratedat: result.rows[0].recoverycodegeneratedat,
         }
       }
     }

@@ -1,4 +1,5 @@
 export const instant = false
+import { formatToTimeZone } from "../../../../lib/converters/date";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Your Personal Info",
@@ -15,6 +16,12 @@ export default async function Personal_info(){
         redirect('/account')
     }
     else if (data.finished == "FALSE") redirect('/account/signedin')
+
+    let rcs = ``
+    if (data.recoverycodestatus == false) rcs = `unused`
+    else if (data.recoverycodestatus == null) rcs = `?`
+    else rcs = `used`
+    
     return(<>
         <main>
             <h2 className="fw5 title"></h2>
@@ -64,8 +71,9 @@ export default async function Personal_info(){
                             <Link className="btn" href='/account/changepassword'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
                         </div>
                         <h2 className="fw5 apm_">Recovery Code</h2>
-                        <p className="apm_">This code can be used once.<br></br>Last generated:</p>
-                        <button className="apm_">Generate</button>
+                        <p className="apm_">This code can be used once. You won't be able to see it anymore.<br></br>You can generate new code once this code is used.</p>
+                        <p className="apm_" style={{color: '#808080'}}>Last generated: {formatToTimeZone(data.recoverycodegeneratedat)}<br></br>Status: {rcs}</p>
+                        <Link className={"apm_ btn rcb" + rcs} href='/account/recovery-code'>Generate</Link>
                         <h2 className="fw5 apm_">Delete your ID</h2>
                         <Link className="btn apm_" href="/account/delete">Delete</Link>
                     </div>
