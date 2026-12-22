@@ -21,7 +21,7 @@ export default async function _signoutfromalldevices(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">Are you sure that you want to sign out from all devices?</h2>
+                        <h2 className="fw5">Are you sure that you want to log out from all devices?</h2>
                         <Link className="btn" href='/account/privacy'>No</Link>
                         <button onClick={signoutfromalldevices}>Yes</button>
                     </div>

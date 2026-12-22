@@ -71,7 +71,7 @@ export default async function Personal_info(){
                             <Link className="btn" href='/account/changepassword'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
                         </div>
                         <h2 className="fw5 apm_">Recovery Code</h2>
-                        <p className="apm_">This code can be used once. You won't be able to see it anymore.<br></br>You can generate new code once this code is used.</p>
+                        <p className="apm_">This code can be used only once. You won't be able to see it again.<br></br>Once you have used this code, you'll be able to generate a new one.</p>
                         <p className="apm_" style={{color: '#808080'}}>Last generated: {formatToTimeZone(data.recoverycodegeneratedat)}<br></br>Status: {rcs}</p>
                         <Link className={"apm_ btn rcb" + rcs} href='/account/recovery-code'>Generate</Link>
                         <h2 className="fw5 apm_">Delete your ID</h2>

@@ -47,9 +47,9 @@ export default async function Personal_info(){
                         <div className="apm_string apms2">
                             <p className="fw5">Hide my name and photo in my reviews</p>
                         </div>
-                        <h2 className="fw5 apm_">Sign out from all devices</h2>
-                        <p className="apm_">Signs you out from all devices except your</p>
-                        <Link href='/account/signoutfromalldevices' className="btn apm_">Sign out</Link>
+                        <h2 className="fw5 apm_">Log out of all devices</h2>
+                        <p className="apm_">Logs you out of all devices except yours</p>
+                        <Link href='/account/logoutofalldevices' className="btn apm_">Log out</Link>
                     </div>
                 </div>
             </div>
