@@ -74,8 +74,8 @@ export default async function Home(){
                         <button className="btn apm1_button" onClick={signout}>
                             <img src="/icons/light_theme/Log out.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Log out.svg" className="dt apm1_button_image"/>
                             <div className="apm1_button_text">
-                                <p className="fw5">Sign out</p>
-                                <p className="fw4">Sign out from all 86B services</p>
+                                <p className="fw5">Log out</p>
+                                <p className="fw4">Log out of all 86B services</p>
                             </div>
                         </button>
                     </div>
