@@ -146,6 +146,7 @@ export default function _86BID_login(){
                             <button className="btn" onClick={setChild_1}>Sign up</button>
                             <button className="btn" onClick={setChild_2}>Log in</button>
                         </div>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By clicking these buttons, you agree with 86base's terms of use.</p>
                     </div>
                 </Suspense>
             </div>
