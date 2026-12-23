@@ -83,6 +83,46 @@ export default function _86BID_login(){
             setMessage('Failed to connect to the server')
         }
     }
+    async function handleSubmit_urc(
+        event: FormEvent<HTMLFormElement>
+    ){
+        event.preventDefault()
+
+        const form = event.currentTarget
+
+        const formData = new FormData(form)
+
+        const data = {
+            id: formData.get('id'),
+            recoverycode_: formData.get('recoverycode'),
+            password: formData.get('password'),
+        }
+
+        try {
+            const response = await fetch('/api/id/urc', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(data)
+            })
+
+            const result = await response.json()
+
+            if (!response.ok) {
+                setMessage(result.error)
+                console.log(result.error)
+                return
+            }
+            createSession(result.session.toString(), result)
+
+            
+
+        } catch (error) {
+            console.error(error)
+            setMessage('Failed to connect to the server')
+        }
+    }
 
     return child
     function setChild_1(){
@@ -90,6 +130,9 @@ export default function _86BID_login(){
     }
     function setChild_2(){
         setChild(_86BID_login_page)
+    }
+    function setChild_3(){
+        setChild(_86BID_forgotpassword)
     }
     function _86BID_start(){
         return(<>
@@ -121,7 +164,9 @@ export default function _86BID_login(){
                             <p className="fw4 fred">{message}</p>
                             <button className="btn" type="submit">Log in</button>
                         </form>
-                        <p className="fw4">Don't have an ID?</p>
+                        <p className="fw4">Forgot password?</p>
+                        <button className="_86BID_login_main_btn" onClick={setChild_3}>Use recovery code</button>
+                        <p className="fw4" style={{marginTop: '16px'}}>Don't have an ID?</p>
                         <button className="_86BID_login_main_btn" onClick={setChild_1}>Sign up</button>
                     </div>
                 </Suspense>
@@ -143,6 +188,26 @@ export default function _86BID_login(){
                         </form>
                         <p className="fw4">Alredy have an ID?</p>
                         <button className="_86BID_login_main_btn" onClick={setChild_2}>Log in</button>
+                    </div>
+                </Suspense>
+            </div>
+        </>)
+    }
+    function _86BID_forgotpassword(){
+        return(<>
+            <div className="_86BID_login">
+                <Suspense fallback={<Loading/>}>
+                    <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
+                    <div className="_86BID_login_main">
+                        <h2 className="fw5">Password reset</h2>
+                        <form onSubmit={handleSubmit_urc}>
+                            <input className="fw4" name="id" type="text" placeholder="Your ID"/>
+                            <input className="fw4" type="text" name="recoverycode" placeholder="Recovery code" style={{marginTop: '-8px'}}/>
+                            <input className="fw4" name="password" type="password" placeholder="New password" style={{marginTop: '0px'}}/>
+                            <p className="fw4 fred">{message}</p>
+                            <button className="btn" type="submit">Log in</button>
+                        </form>
+                        <button className="_86BID_login_main_btn" onClick={setChild_2}>Back</button>
                     </div>
                 </Suspense>
             </div>
