@@ -146,7 +146,7 @@ export default function _86BID_login(){
                             <button className="btn" onClick={setChild_1}>Sign up</button>
                             <button className="btn" onClick={setChild_2}>Log in</button>
                         </div>
-                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By clicking these buttons, you agree with 86base's terms of use.</p>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
                     </div>
                 </Suspense>
             </div>
@@ -169,6 +169,7 @@ export default function _86BID_login(){
                         <button className="_86BID_login_main_btn" onClick={setChild_3}>Use recovery code</button>
                         <p className="fw4" style={{marginTop: '16px'}}>Don't have an ID?</p>
                         <button className="_86BID_login_main_btn" onClick={setChild_1}>Sign up</button>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
                     </div>
                 </Suspense>
             </div>
@@ -189,6 +190,7 @@ export default function _86BID_login(){
                         </form>
                         <p className="fw4">Alredy have an ID?</p>
                         <button className="_86BID_login_main_btn" onClick={setChild_2}>Log in</button>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
                     </div>
                 </Suspense>
             </div>
@@ -209,6 +211,7 @@ export default function _86BID_login(){
                             <button className="btn" type="submit">Log in</button>
                         </form>
                         <button className="_86BID_login_main_btn" onClick={setChild_2}>Back</button>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
                     </div>
                 </Suspense>
             </div>
