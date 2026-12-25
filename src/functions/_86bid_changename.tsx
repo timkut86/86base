@@ -4,6 +4,7 @@ import Link from "next/link"
 import Loading from "@/app/loading";
 import { useState, type FormEvent } from "react";
 import { redirect } from "next/navigation";
+import { ll } from "../../lib/languages/language";
 export default function Changename(){
     const [message, setMessage] = useState(' ')
     async function rename(
@@ -39,13 +40,13 @@ export default function Changename(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">Change name</h2>
+                        <h2 className="fw5">{ll.account.changename}</h2>
                         <form onSubmit={rename}>
-                            <input className="fw4" name="name" type="text" placeholder="New name"/>
+                            <input className="fw4" name="name" type="text" placeholder={ll.account.newname}/>
                             <p className="fw4">{message}</p>
-                            <button className="btn" type="submit">Change</button>
+                            <button className="btn" type="submit">{ll.account.change}</button>
                         </form>
-                        <Link className="btn" href='/account/personal-info'>Back</Link>
+                        <Link className="btn" href='/account/personal-info'>{ll.back}</Link>
                     </div>
                 </Suspense>
             </div>

@@ -1,7 +1,8 @@
 export const instant = false
 import type { Metadata } from "next";
+import { ll } from "../../../../lib/languages/language";
 export const metadata: Metadata = {
-  title: "Change password",
+  title: ll.account.changepassword,
   description: "",
 };
 import Link from "next/link"; 

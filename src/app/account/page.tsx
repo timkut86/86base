@@ -3,8 +3,9 @@ import type { Metadata } from "next";
 import { redirect } from 'next/navigation'
 import _86BID_login from "@/functions/_86bid_login";
 import Loading from "../loading";
+import { ll } from "../../../lib/languages/language";
 export const metadata: Metadata = {
-  title: "Signing in to an 86base ID",
+  title: ll.signingintoan86bid,
   description: "",
 };
 import session_data from "../api/id/session";

@@ -3,8 +3,9 @@ import NewsIF from "@/entities/news";
 import { Card1 } from "@/functions/cards";
 import type { Metadata } from "next";
 import Error from "../error";
+import { ll } from "../../../lib/languages/language";
 export const metadata: Metadata = {
-  title: "News - 86base",
+  title: ll.News + " - 86base",
   description: "",
 };
 export const instant = false
@@ -17,11 +18,11 @@ export default async function News() {
         const news = result.rows;
         return (<>
             <main>
-                <h2 className="fw5 title">News</h2>
+                <h2 className="fw5 title">{ll.News}</h2>
                 <div className="section1 home_news">
                     <div className="cards1">
                         {news.map((nn) => (
-                            <div className="card1 home_news" key={nn.id}>{<Card1 title={nn.title} text={nn.text} btn_text="More" img="/" l=""></Card1>}</div>
+                            <div className="card1 home_news" key={nn.id}>{<Card1 title={nn.title} text={nn.text} btn_text={ll.MoreSN} img="/" l=""></Card1>}</div>
                         ))}
                     </div>
                 </div>

@@ -1,7 +1,8 @@
 export const instant = false
 import type { Metadata } from "next";
+import { ll } from "../../../../lib/languages/language";
 export const metadata: Metadata = {
-  title: "Sign out from all devices",
+  title: ll.account.logoutofalldevices,
   description: "",
 };
 import Link from "next/link"; 
@@ -21,9 +22,9 @@ export default async function _signoutfromalldevices(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">Are you sure you want to log out of all devices?</h2>
-                        <Link className="btn" href='/account/privacy'>No</Link>
-                        <button onClick={signoutfromalldevices}>Yes</button>
+                        <h2 className="fw5">{ll.account.areyousurelog}</h2>
+                        <Link className="btn" href='/account/privacy'>{ll.account.no}</Link>
+                        <button onClick={signoutfromalldevices}>{ll.account.yes}</button>
                     </div>
                 </Suspense>
             </div>

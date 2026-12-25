@@ -2,8 +2,9 @@ export const instant = false
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Loading from "@/app/loading";
+import { ll } from "../../../../lib/languages/language";
 export const metadata: Metadata = {
-  title: "86base Recovery Code",
+  title: ll.account._86baserecoverycode,
   description: "",
 };
 import Link from "next/link"; 
@@ -28,8 +29,8 @@ export default async function recovery_code(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <h2 className="reccode">{recoverycode}</h2>
-                    <p className="fw4 it">Warning! You WON'T be able to see the code ANYMORE. You can generate new code again once you use this one.</p>
-                    <Link className="btn" href="/account/personal-info">I have saved this code</Link>
+                    <p className="fw4 it">{ll.account.warningrecoverycode}</p>
+                    <Link className="btn" href="/account/personal-info">{ll.account.ihavesavedthiscode}</Link>
                 </Suspense>
             </div>
         </>)

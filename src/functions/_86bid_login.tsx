@@ -5,6 +5,7 @@ import Loading from "@/app/loading";
 import { useState, type FormEvent } from "react";
 import { createSession } from "@/app/api/id/session";
 import { redirect } from "next/navigation";
+import { ll } from "../../lib/languages/language";
 export default function _86BID_login(){
     const [child, setChild] = useState(_86BID_start)
     const [message, setMessage] = useState('')
@@ -140,13 +141,13 @@ export default function _86BID_login(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main _86BID_login_main_s">
-                        <h2 className="fw5">Sign in</h2>
-                        <p className="fw4">Let's get you signed in to an 86BID.</p>
+                        <h2 className="fw5">{ll.signin}</h2>
+                        <p className="fw4">{ll.signintext}</p>
                         <div className="_86BID_login_main_s_btns" style={{flexWrap: 'wrap'}}>
-                            <button className="btn" onClick={setChild_1}>Sign up</button>
-                            <button className="btn" onClick={setChild_2}>Log in</button>
+                            <button className="btn" onClick={setChild_1}>{ll.signup}</button>
+                            <button className="btn" onClick={setChild_2}>{ll.login}</button>
                         </div>
-                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>{ll.login_terms}</p>
                     </div>
                 </Suspense>
             </div>
@@ -158,18 +159,18 @@ export default function _86BID_login(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">Log in</h2>
+                        <h2 className="fw5">{ll.login}</h2>
                         <form onSubmit={handleSubmit_login}>
-                            <input className="fw4" name="id" type="text" placeholder="Your ID"/>
-                            <input className="fw4" name="password" type="password" placeholder="Password" style={{marginTop: '0px'}}/>
+                            <input className="fw4" name="id" type="text" placeholder={ll.yourid}/>
+                            <input className="fw4" name="password" type="password" placeholder={ll.password} style={{marginTop: '0px'}}/>
                             <p className="fw4 fred">{message}</p>
-                            <button className="btn" type="submit">Log in</button>
+                            <button className="btn" type="submit">{ll.login}</button>
                         </form>
-                        <p className="fw4">Forgot password?</p>
-                        <button className="_86BID_login_main_btn" onClick={setChild_3}>Use recovery code</button>
-                        <p className="fw4" style={{marginTop: '16px'}}>Don't have an ID?</p>
-                        <button className="_86BID_login_main_btn" onClick={setChild_1}>Sign up</button>
-                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
+                        <p className="fw4">{ll.forgotpassword}</p>
+                        <button className="_86BID_login_main_btn" onClick={setChild_3}>{ll.userecoverycode}</button>
+                        <p className="fw4" style={{marginTop: '16px'}}>{ll.donthaveanid}</p>
+                        <button className="_86BID_login_main_btn" onClick={setChild_1}>{ll.signup}</button>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>{ll.login_terms}</p>
                     </div>
                 </Suspense>
             </div>
@@ -181,16 +182,16 @@ export default function _86BID_login(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">Sign up</h2>
+                        <h2 className="fw5">{ll.signup}</h2>
                         <form onSubmit={handleSubmit_signup}>
-                            <input className="fw4" type="text" name="name" placeholder="Your name"/>
-                            <input className="fw4" type="text" name="secondname" placeholder="Your second name" style={{marginTop: '-8px'}}/>
-                            <input className="fw4" type="text" name="password" placeholder="Password" style={{marginTop: '0px'}}/>
-                            <button className="btn" type="submit">Create</button>
+                            <input className="fw4" type="text" name="name" placeholder={ll.yourname}/>
+                            <input className="fw4" type="text" name="secondname" placeholder={ll.yoursecondname} style={{marginTop: '-8px'}}/>
+                            <input className="fw4" type="text" name="password" placeholder={ll.password} style={{marginTop: '0px'}}/>
+                            <button className="btn" type="submit">{ll.create}</button>
                         </form>
-                        <p className="fw4">Alredy have an ID?</p>
-                        <button className="_86BID_login_main_btn" onClick={setChild_2}>Log in</button>
-                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
+                        <p className="fw4">{ll.alreadyhaveanid}</p>
+                        <button className="_86BID_login_main_btn" onClick={setChild_2}>{ll.login}</button>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>{ll.login_terms}</p>
                     </div>
                 </Suspense>
             </div>
@@ -202,16 +203,16 @@ export default function _86BID_login(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">Password reset</h2>
+                        <h2 className="fw5">{ll.passwordreset}</h2>
                         <form onSubmit={handleSubmit_urc}>
-                            <input className="fw4" name="id" type="text" placeholder="Your ID"/>
-                            <input className="fw4" type="text" name="recoverycode" placeholder="Recovery code" style={{marginTop: '-8px'}}/>
-                            <input className="fw4" name="password" type="password" placeholder="New password" style={{marginTop: '0px'}}/>
+                            <input className="fw4" name="id" type="text" placeholder={ll.yourid}/>
+                            <input className="fw4" type="text" name="recoverycode" placeholder={ll.recoverycode} style={{marginTop: '-8px'}}/>
+                            <input className="fw4" name="password" type="password" placeholder={ll.newpassword} style={{marginTop: '0px'}}/>
                             <p className="fw4 fred">{message}</p>
-                            <button className="btn" type="submit">Log in</button>
+                            <button className="btn" type="submit">{ll.login}</button>
                         </form>
-                        <button className="_86BID_login_main_btn" onClick={setChild_2}>Back</button>
-                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>By loging in to 86Base ID, you agree with 86base's terms of use.</p>
+                        <button className="_86BID_login_main_btn" onClick={setChild_2}>{ll.back}</button>
+                        <p className="fw4" style={{marginTop: '32px', textAlign: 'center'}}>{ll.login_terms}</p>
                     </div>
                 </Suspense>
             </div>

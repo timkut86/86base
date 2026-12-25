@@ -1,7 +1,8 @@
 export const instant = false
 import type { Metadata } from "next";
+import { ll } from "../../lib/languages/language";
 export const metadata: Metadata = {
-  title: "86base - a timkut86's project",
+  title: "86base - " + ll.sitetitle,
   description: "",
   icons: {
     icon: '/logos/86base_logo1.svg',
@@ -31,7 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   session_data()
   return (
     <html
-      lang="en"
+      lang={ll.l}
       className={``}
     >
       <body className="">

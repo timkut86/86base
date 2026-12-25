@@ -4,6 +4,7 @@ import Link from "next/link"
 import Loading from "@/app/loading";
 import { useState, type FormEvent } from "react";
 import { redirect } from "next/navigation";
+import { ll } from "../../lib/languages/language";
 export default function Changepassword(){
     const [message, setMessage] = useState(' ')
     async function change(
@@ -40,14 +41,14 @@ export default function Changepassword(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">Change password</h2>
+                        <h2 className="fw5">{ll.account.changepassword}</h2>
                         <form onSubmit={change}>
-                            <input className="fw4" name="oldp" type="password" placeholder="Old password"/>
-                            <input className="fw4" name="newp" type="password" placeholder="New password"/>
+                            <input className="fw4" name="oldp" type="password" placeholder={ll.account.oldpassword}/>
+                            <input className="fw4" name="newp" type="password" placeholder={ll.newpassword}/>
                             <p className="fw4">{message}</p>
-                            <button className="btn" type="submit">Change</button>
+                            <button className="btn" type="submit">{ll.account.change}</button>
                         </form>
-                        <Link className="btn" href='/account/personal-info'>Back</Link>
+                        <Link className="btn" href='/account/personal-info'>{ll.back}</Link>
                     </div>
                 </Suspense>
             </div>

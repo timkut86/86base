@@ -6,8 +6,9 @@ interface CardProps {
     l: string
 }
 import Link from "next/link"
+import { ll } from "../../lib/languages/language"
 
-export function Card1({title, text, btn_text, img, l = ""}: CardProps){
+export function Card1({title, text, btn_text=ll.MoreSN, img, l = ""}: CardProps){
     let text4card = text.slice(0, 93)
     if (text4card.length == 93){
         text4card += '...'

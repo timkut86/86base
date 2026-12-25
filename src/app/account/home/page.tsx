@@ -1,7 +1,8 @@
 export const instant = false
 import type { Metadata } from "next";
+import { ll } from "../../../../lib/languages/language";
 export const metadata: Metadata = {
-  title: "Your ID",
+  title: ll.yourid,
   description: "",
 };
 import signout from "@/app/api/id/signout";
@@ -23,11 +24,11 @@ export default async function Home(){
                 <div className="account_menu">
                     <div className="cc"><div className="c"></div></div>
                     <div className="account_menu_buttons">
-                        <Link className="btn account_menu_btn" href='/account/home'><img src="/icons/light_theme/Home.svg" className="lt"/><img src="/icons/dark_theme/Home.svg" className="dt"/>Home</Link>
-                        <Link className="btn account_menu_btn" href='/account/personal-info'><img src="/icons/light_theme/User.svg" className="lt"/><img src="/icons/dark_theme/User.svg" className="dt"/>Personal Info</Link>
-                        <Link className="btn account_menu_btn" href='/account/privacy'><img src="/icons/light_theme/Shield.svg" className="lt"/><img src="/icons/dark_theme/Shield.svg" className="dt"/>Privacy</Link>
-                        <Link className="btn account_menu_btn" href='/account/payments'><img src="/icons/light_theme/Credit card.svg" className="lt"/><img src="/icons/dark_theme/Credit card.svg" className="dt"/>Payments</Link>
-                        <Link className="btn account_menu_btn" href='/account/services'><img src="/icons/light_theme/Layout.svg" className="lt"/><img src="/icons/dark_theme/Layout.svg" className="dt"/>Services</Link>
+                        <Link className="btn account_menu_btn" href='/account/home'><img src="/icons/light_theme/Home.svg" className="lt"/><img src="/icons/dark_theme/Home.svg" className="dt"/>{ll.apms.b0}</Link>
+                        <Link className="btn account_menu_btn" href='/account/personal-info'><img src="/icons/light_theme/User.svg" className="lt"/><img src="/icons/dark_theme/User.svg" className="dt"/>{ll.apms.b1}</Link>
+                        <Link className="btn account_menu_btn" href='/account/privacy'><img src="/icons/light_theme/Shield.svg" className="lt"/><img src="/icons/dark_theme/Shield.svg" className="dt"/>{ll.apms.b2}</Link>
+                        <Link className="btn account_menu_btn" href='/account/payments'><img src="/icons/light_theme/Credit card.svg" className="lt"/><img src="/icons/dark_theme/Credit card.svg" className="dt"/>{ll.apms.b3}</Link>
+                        <Link className="btn account_menu_btn" href='/account/services'><img src="/icons/light_theme/Layout.svg" className="lt"/><img src="/icons/dark_theme/Layout.svg" className="dt"/>{ll.apms.b4}</Link>
                     </div>
                 </div>
                 <div className="account_page_main">
@@ -42,40 +43,40 @@ export default async function Home(){
                         <Link className="btn apm1_button" href='/account/personal-info'>
                             <img src="/icons/light_theme/User.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/User.svg" className="dt apm1_button_image"/>
                             <div className="apm1_button_text">
-                                <p className="fw5">Personal Info</p>
-                                <p className="fw4">Your name, photo, age, ID, change password, delete ID</p>
+                                <p className="fw5">{ll.apms.b1}</p>
+                                <p className="fw4">{ll.apms.b1t}</p>
                             </div>
                             <img src="/icons/light_theme/Arrow right.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Arrow right.svg" className="dt apm1_button_image"/>
                         </Link>
                         <Link className="btn apm1_button" href='/account/privacy'>
                             <img src="/icons/light_theme/Shield.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Shield.svg" className="dt apm1_button_image"/>
                             <div className="apm1_button_text">
-                                <p className="fw5">Privacy</p>
-                                <p className="fw4">Your privacy on 86B services</p>
+                                <p className="fw5">{ll.apms.b2}</p>
+                                <p className="fw4">{ll.apms.b2t}</p>
                             </div>
                             <img src="/icons/light_theme/Arrow right.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Arrow right.svg" className="dt apm1_button_image"/>
                         </Link>
                         <Link className="btn apm1_button" href='/account/payments'>
                             <img src="/icons/light_theme/Credit card.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Credit card.svg" className="dt apm1_button_image"/>
                             <div className="apm1_button_text">
-                                <p className="fw5">Payments</p>
-                                <p className="fw4">Add and delete your payments</p>
+                                <p className="fw5">{ll.apms.b3}</p>
+                                <p className="fw4">{ll.apms.b3t}</p>
                             </div>
                             <img src="/icons/light_theme/Arrow right.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Arrow right.svg" className="dt apm1_button_image"/>
                         </Link>
                         <Link className="btn apm1_button" href='/account/services'>
                             <img src="/icons/light_theme/Layout.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Layout.svg" className="dt apm1_button_image"/>
                             <div className="apm1_button_text">
-                                <p className="fw5">Services</p>
-                                <p className="fw4">Your data on 86B services</p>
+                                <p className="fw5">{ll.apms.b4}</p>
+                                <p className="fw4">{ll.apms.b4t}</p>
                             </div>
                             <img src="/icons/light_theme/Arrow right.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Arrow right.svg" className="dt apm1_button_image"/>
                         </Link>
                         <button className="btn apm1_button" onClick={signout}>
                             <img src="/icons/light_theme/Log out.svg" className="lt apm1_button_image"/><img src="/icons/dark_theme/Log out.svg" className="dt apm1_button_image"/>
                             <div className="apm1_button_text">
-                                <p className="fw5">Log out</p>
-                                <p className="fw4">Log out of all 86B services</p>
+                                <p className="fw5">{ll.apms.b5}</p>
+                                <p className="fw4">{ll.apms.b5t}</p>
                             </div>
                         </button>
                     </div>
