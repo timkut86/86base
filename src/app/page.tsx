@@ -6,7 +6,7 @@ import Home_news from "@/functions/home_news";
 export default async function Home() {
   return (<>
     <Banners/>
-    <Home_services/>
     <Home_news/>
+    <Home_services/>
   </>);
 }

@@ -16,7 +16,7 @@ export default async function Home_news(){
             <div className="section1 home_news">
                 <h2 className="fw6">{ll.News}</h2>
                 <div className="cards1">
-                    {news.slice(0, 3).map((nn) => (
+                    {news.slice(0, 4).map((nn) => (
                         <div className="card1 home_news" key={nn.id}>{<Card1 title={nn.title} text={nn.text} btn_text={ll.MoreSN} img="/" l=""></Card1>}</div>
                     ))}
                 </div>

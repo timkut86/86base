@@ -37,17 +37,6 @@ export default async function Personal_info(){
                             <Link className="btn round" href="/account/home"><img src="/icons/light_theme/Arrow Left.svg" className="lt"/><img src="/icons/dark_theme/Arrow Left.svg" className="dt"/></Link>
                             <h2 className="fw5">{ll.apms.b2}</h2>
                         </div>
-                        <div className="apm_string apms2">
-                            <p className="fw5">Everyone can see my second name</p>
-                        </div>
-                        <div className="line"></div>
-                        <div className="apm_string apms2">
-                            <p className="fw5">Everyone can see my photo</p>
-                        </div>
-                        <h2 className="fw5 apm_">My privacy in the SET</h2>
-                        <div className="apm_string apms2">
-                            <p className="fw5">Hide my name and photo in my reviews</p>
-                        </div>
                         <h2 className="fw5 apm_">{ll.account.logoutofalldevices}</h2>
                         <p className="apm_">{ll.account.logsoutofalldevices}</p>
                         <Link href='/account/logoutofalldevices' className="btn apm_">{ll.account.logout}</Link>

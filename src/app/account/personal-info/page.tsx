@@ -44,33 +44,35 @@ export default async function Personal_info(){
                             <Link className="btn round" href="/account/home"><img src="/icons/light_theme/Arrow Left.svg" className="lt"/><img src="/icons/dark_theme/Arrow Left.svg" className="dt"/></Link>
                             <h2 className="fw5">{ll.apms.b1}</h2>
                         </div>
-                        <div className="apm_string">
-                            <p className="fw5">{ll.account.name}</p>
-                            <p className="fw4">{data.name}</p>
-                            <Link className="btn" href='/account/changename'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
-                        </div>
-                        <div className="line"></div>
-                        <div className="apm_string">
-                            <p className="fw5">{ll.account.secondname}</p>
-                            <p className="fw4">{data.secondname}</p>
-                            <Link className="btn" href='/account/changesecondname'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
-                        </div>
-                        <div className="line"></div>
-                        <div className="apm_string">
-                            <p className="fw5">{ll.account.photo}</p>
-                            <p className="fw4"><img src="/icons/profile_default.png"/></p>
-                            <button><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></button>
-                        </div>
-                        <div className="line"></div>
-                        <div className="apm_string">
-                            <p className="fw5">ID</p>
-                            <p className="fw4">{data.id}</p>
-                        </div>
-                        <div className="line"></div>
-                        <div className="apm_string">
-                            <p className="fw5">{ll.account.password}</p>
-                            <p className="fw4"></p>
-                            <Link className="btn" href='/account/changepassword'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
+                        <div className="apm_w">
+                            <div className="apm_string">
+                                <p className="fw5">{ll.account.name}</p>
+                                <p className="fw4">{data.name}</p>
+                                <Link className="btn" href='/account/changename'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
+                            </div>
+                            <div className="line"></div>
+                            <div className="apm_string">
+                                <p className="fw5">{ll.account.secondname}</p>
+                                <p className="fw4">{data.secondname}</p>
+                                <Link className="btn" href='/account/changesecondname'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
+                            </div>
+                            <div className="line"></div>
+                            <div className="apm_string">
+                                <p className="fw5">{ll.account.photo}</p>
+                                <p className="fw4"><img src="/icons/profile_default.png"/></p>
+                                <button><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></button>
+                            </div>
+                            <div className="line"></div>
+                            <div className="apm_string">
+                                <p className="fw5">ID</p>
+                                <p className="fw4">{data.id}</p>
+                            </div>
+                            <div className="line"></div>
+                            <div className="apm_string">
+                                <p className="fw5">{ll.account.password}</p>
+                                <p className="fw4"></p>
+                                <Link className="btn" href='/account/changepassword'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
+                            </div>
                         </div>
                         <h2 className="fw5 apm_">{ll.account.recoverycode}</h2>
                         <p className="apm_">{ll.account.recoverycodet}</p>

@@ -3,7 +3,6 @@ import Link from "next/link"
 import { ll } from "../../lib/languages/language"
 export default async function Footer(){
     return(<>
-        <div className="line"></div>
         <footer>
             <div className="footer_part_1">
                 <div><img src="/logos/logo2.png"/></div>

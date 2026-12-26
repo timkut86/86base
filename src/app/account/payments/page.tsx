@@ -36,20 +36,6 @@ export default async function Personal_info(){
                             <Link className="btn round" href="/account/home"><img src="/icons/light_theme/Arrow Left.svg" className="lt"/><img src="/icons/dark_theme/Arrow Left.svg" className="dt"/></Link>
                             <h2 className="fw5">{ll.apms.b3}</h2>
                         </div>
-                        <div className="apm_string">
-                            <p className="fw5">86B Card</p>
-                            <p className="fw4">$XXX</p>
-                            <button><img src="/icons/light_theme/Arrow Right.svg" className="lt"/><img src="/icons/dark_theme/Arrow Right.svg" className="dt"/></button>
-                        </div>
-                        <div className="line"></div>
-                        <div className="apm_string">
-                            <p className="fw5">Other cards</p>
-                            <p className="fw4">2</p>
-                            <button><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></button>
-                        </div>
-                        <h2 className="fw5 apm_">Your transactions</h2>
-                        <h2 className="fw5 apm_">Clear your transaction history</h2>
-                        <button className="apm_">Clear</button>
                     </div>
                 </div>
             </div>
