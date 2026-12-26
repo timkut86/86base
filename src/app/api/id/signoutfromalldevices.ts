@@ -25,7 +25,6 @@ export default async function signoutfromalldevices(){
              WHERE id = $2;`,
              [session_id, _86bid]
         )
-        redirect('account/home')
     }
     catch(error){
             const result = await pool.query(
