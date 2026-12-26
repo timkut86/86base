@@ -81,8 +81,8 @@
             "yourprivacy": "Your Privacy",
             "yourpayments": "Your Payments",
             "youon86bsercices": "You on 86B services",
-            "delete86bid": "Удалить 86base ID",
-            "_86baserecoverycode": "Код восстановления 86base",
+            "delete86bid": "Delete 86base ID",
+            "_86baserecoverycode": "86base Recovery Code",
             "warningrecoverycode": "Warning! You WON'T be able to see the code ANYMORE. You can generate new code again once you use this one.",
             "ihavesavedthiscode": "I have saved this code",
             "changename": "Change name",
@@ -100,7 +100,8 @@
         "Repo": "Repo",
         "sorry": "Sorry",
         "anerrorocc": "An error occured. Please restart the page.",
-        "notfound": "Not found"
+        "notfound": "Not found",
+        "banned": "Your 86base ID has been blocked due to violations of 86base's terms of use. Thank you for using 86B services."
     },
     "ru":{
         "l": "ru",
@@ -203,6 +204,7 @@
         "Repo": "Репо",
         "sorry": "Извините",
         "anerrorocc": "Произошла ошибка. Попробуйте перезагрузить страницу.",
-        "notfound": "Не найдено"
+        "notfound": "Не найдено",
+        "banned": "Ваш 86base ID заблокирован из-за нарушений условия пользования 86base. Спасибо, что вы пользовались сервисами 86base."
     }
 }

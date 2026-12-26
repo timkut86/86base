@@ -14,6 +14,7 @@ export default async function changesecondname(){
         if(data == null){
             redirect('/account')
         }
+    else if(data?.ban) redirect('/banned')
     else if (data.finished == "FALSE") redirect('/account/signedin')
     else return <Changesecondname/>
 }

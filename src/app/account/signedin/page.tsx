@@ -17,6 +17,7 @@ export default async function Signedin(){
     if(data == null){
         redirect('/account')
     }
+    else if(data?.ban) redirect('/banned')
     else if (data.finished != "FALSE") redirect('/account/home')
     const cookieStore = await cookies()
     const id = cookieStore.get('86bid')?.value.toString()

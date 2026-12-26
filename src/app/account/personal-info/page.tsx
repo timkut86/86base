@@ -16,6 +16,7 @@ export default async function Personal_info(){
     if(data == null){
         redirect('/account')
     }
+    else if(data?.ban) redirect('/banned')
     else if (data.finished == "FALSE") redirect('/account/signedin')
 
     let rcs = ``

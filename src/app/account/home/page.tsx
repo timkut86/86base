@@ -16,6 +16,7 @@ export default async function Home(){
     if(data == null){
         redirect('/account')
     }
+    else if(data?.ban) redirect('/banned')
     else if (data.finished == "FALSE") redirect('/account/signedin')
     return(<>
         <main>

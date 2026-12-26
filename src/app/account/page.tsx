@@ -15,6 +15,7 @@ export default async function Account(){
     if(data == null){
       return <Suspense  fallback={<Loading/>}><_86BID_login/></Suspense>
     }
+    else if(data?.ban) redirect('/banned')
     else if (data.finished != "FALSE") redirect('/account/home')
     else redirect('/account/signedin')
 }
