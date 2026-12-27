@@ -16,9 +16,9 @@ export default async function recovery_code(){
         if(data == null){
             redirect('/account')
         }
+    else if (data.recoverycodestatus == false) redirect ('/account/home')
     else if(data?.ban) redirect('/banned')
     else if (data.finished == "FALSE") redirect('/account/signedin')
-    else if (data.recoverycodestatus == false) redirect ('/account/home')
     const recoverycode = crypto.randomUUID().replace(/-/g, '').slice(0, 12);
 
     const result = await pool.query(
