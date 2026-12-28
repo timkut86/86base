@@ -11,7 +11,7 @@ import { ll } from "../../../lib/languages/language";
 export default async function Banned(){
     const data = await session_data()
     const isBanned = data?.ban
-    if(!isBanned || data == null) redirect('/')
+    if(!isBanned || data == null) redirect('/account')
     else return(<>
             <div className="_86BID_login">
                 <Suspense fallback={<Loading/>}>
