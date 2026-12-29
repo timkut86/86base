@@ -1,9 +1,15 @@
+export const instant = false
 import "../css/nav.css"
 import Image from "next/image"
 import Link from "next/link"
 import { ll } from "../../lib/languages/language"
+import session_data from "@/app/api/id/session"
 
 export default async function Nav(){
+    const data = await session_data()
+    let image = undefined
+    if (data == null) image = "/icons/profile_default.png"
+    else image = data.avatar
     return(<>
         <nav>
             <div className="nav">
@@ -13,7 +19,7 @@ export default async function Nav(){
                     <Link href="/services" className="nav-btn fw5">{ll.nav2}</Link>
                     <Link href="/about" className="nav-btn fw5">{ll.nav3}</Link>     
                 </div>
-                <Link href="/account" className="nav_ava ava"><img src="/icons/profile_default.png" alt="avatar"/></Link>
+                <Link href="/account" className="nav_ava ava"><img src={image} alt="avatar"/></Link>
             </div>
         </nav>
     </>)

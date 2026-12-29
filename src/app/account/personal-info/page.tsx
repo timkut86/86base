@@ -60,8 +60,8 @@ export default async function Personal_info(){
                             <div className="line"></div>
                             <div className="apm_string">
                                 <p className="fw5">{ll.account.photo}</p>
-                                <p className="fw4"><img src="/icons/profile_default.png"/></p>
-                                <button><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></button>
+                                <p className="fw4"><img src={data.avatar}/></p>
+                                <Link className="btn" href='/account/changeimage'><img src="/icons/light_theme/Edit 2.svg" className="lt"/><img src="/icons/dark_theme/Edit 2.svg" className="dt"/></Link>
                             </div>
                             <div className="line"></div>
                             <div className="apm_string">

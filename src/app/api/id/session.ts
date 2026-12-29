@@ -55,7 +55,8 @@ export default async function session_data(){
           finished: cookieStore.get('86bid-finished')?.value.toString(),
           recoverycodestatus: result.rows[0].recoverycodestatus,
           recoverycodegeneratedat: result.rows[0].recoverycodegeneratedat,
-          ban: result.rows[0].ban
+          ban: result.rows[0].ban,
+          avatar: result.rows[0].avatar
         }
       }
     }
