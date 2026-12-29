@@ -4,7 +4,7 @@ import { ll } from "../../lib/languages/language"
 export default function Home_services(){
     return(<>
         <div className="section1 home_services">
-            <h2 className="fw5">{ll.Services}</h2>
+            <h2 className="fw6">{ll.Services}</h2>
             <div className="cards1">
                 <div className="card1 home_service">{<Card1 title={ll.sSETtitle} text={ll.sSETtext} btn_text={ll.MoreSN} img="/SET_background.png" l="SET"></Card1>}</div>
                 <div className="card1 home_service">{<Card1 title={ll.sRoomtitle} text={ll.sRoomtext} btn_text={ll.MoreSN} img="/Room_background.png" l="Room"></Card1>}</div>
