@@ -39,7 +39,6 @@ button.round, .btn.round{
     backdrop-filter: none;
 }
 .ava{
-    background-color: var(--foreground);
     aspect-ratio: 1/1;
     border-radius: 100%;
     img{
