@@ -27,7 +27,7 @@ export default async function Signedin(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <img className="_86BID_login_signedin_img" src={data.avatar}/>
-                    <h2 className="fw5">{ll.welcometo86base}<br></br> {name}!</h2>
+                    <h2 className="fw6">{ll.welcometo86base}<br></br> {name}!</h2>
                     <p className="fw4 it">{ll.hereisyourid}{id}.<br></br>{ll.SAVEid}</p>
                     <button className="btn" onClick={fnshd}>{ll.next}</button>
                 </Suspense>

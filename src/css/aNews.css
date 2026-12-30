@@ -1,0 +1,28 @@
+.aNews{
+    width: 100%;
+    max-width: 960px;
+    h2{
+        font-size: 32px;
+        text-align: justify;
+    }
+    p{
+        font-size: 16px;
+        margin-bottom: 16px;
+        text-align: justify;
+    }
+    img{
+        margin-top: 32px;
+        margin-bottom: 32px;
+        border-radius: var(--br_);
+        width: 100%;
+        aspect-ratio: 16/9;
+    }
+    @media (max-width: 960px){
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+    .date{
+        color: #808080;
+        margin-bottom: 32px;
+    }
+}

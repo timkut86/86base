@@ -21,6 +21,7 @@ import "../css/buttons.css"
 import "../css/footer.css"
 import "../css/account.css"
 import "../css/alertwindow.css"
+import '../css/aNews.css'
 
 import Nav from "@/functions/nav";
 import Loading from "./loading";

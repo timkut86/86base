@@ -19,7 +19,7 @@ export default async function Personal_info(){
     else if (data.finished == "FALSE") redirect('/account/signedin')
     return(<>
         <main>
-            <h2 className="fw5 title"></h2>
+            <h2 className="fw6 title"></h2>
             <div className="account_page">
                 <div className="account_menu">
                     <div className="cc"><div className="c"></div></div>
@@ -37,6 +37,7 @@ export default async function Personal_info(){
                             <Link className="btn round" href="/account/home"><img src="/icons/light_theme/Arrow Left.svg" className="lt"/><img src="/icons/dark_theme/Arrow Left.svg" className="dt"/></Link>
                             <h2 className="fw5">{ll.apms.b4}</h2>
                         </div>
+                        <p className="fw4">coming soon...</p>
                     </div>
                 </div>
             </div>

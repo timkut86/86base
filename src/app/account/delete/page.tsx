@@ -23,7 +23,7 @@ export default async function Delete(){
                 <Suspense fallback={<Loading/>}>
                     <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
                     <div className="_86BID_login_main">
-                        <h2 className="fw5">{ll.account.areyousuredelete}</h2>
+                        <h2 className="fw6">{ll.account.areyousuredelete}</h2>
                         <Link className="btn" href='/account/personal-info'>{ll.account.no}</Link>
                         <button onClick={_delete}>{ll.account.yes}</button>
                     </div>

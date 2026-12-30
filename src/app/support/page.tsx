@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 export default function Support(){
     return(<>
      <main>
-        <h2 className="fw5 title">Support</h2>
+        <h2 className="fw6 title">Support</h2>
         <div className="text_1">
             <h3 className="fw5">How can I support 86base?</h3>
             <p className="fw4">You can support 86base by:</p>

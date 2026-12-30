@@ -37,7 +37,7 @@ export default async function Home(){
                         <div className="apm1_user">
                             <img src={data.avatar}/>
                             <div className="apm1_user_text">
-                                <p className="fw5">{data.name} {data.secondname}</p>
+                                <p className="fw6">{data.name} {data.secondname}</p>
                                 <p className="fw4">#{data.id}</p>
                             </div>
                         </div>

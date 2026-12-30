@@ -4,5 +4,5 @@ export const metadata: Metadata = {
   description: "",
 };
 export default function Privacy(){
-    return
+    return <p className="fw4">coming soon...</p>
 }

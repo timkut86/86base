@@ -27,7 +27,7 @@ export default async function Personal_info(){
     
     return(<>
         <main>
-            <h2 className="fw5 title"></h2>
+            <h2 className="fw6 title"></h2>
             <div className="account_page">
                 <div className="account_menu">
                     <div className="cc"><div className="c"></div></div>
