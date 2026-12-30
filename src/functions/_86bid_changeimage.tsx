@@ -69,6 +69,25 @@ export default function Changeimage(request: any){
             );
         }
     }
+    async function setdefaultimage(){
+        try{
+            const _fetch = await fetch('/api/id/get', {method: 'GET', headers:{'Content-Type': 'application/json'}})
+            const _data = await _fetch.json()
+
+            const final = await fetch('/api/id/avatar', {method: 'POST', body: JSON.stringify({
+                path: `/icons/profile_default.png`,
+                id: _data.id
+            })})
+            setMessage('set default image')
+
+        } catch (error) {
+            setMessage(
+                error instanceof Error
+                    ? error.message
+                    : "Something went wrong"
+            );
+        }
+    }
 
     if(loading) return <Loading/>
     return(<>
@@ -82,6 +101,7 @@ export default function Changeimage(request: any){
                             <p className="fw4">{message}</p>
                             <button className="btn" type="submit">{ll.account.change}</button>
                         </form>
+                        <button className="btn" onClick={setdefaultimage}>{ll.account.setdefaultimage}</button>
                         <Link className="btn" href='/account/personal-info'>{ll.back}</Link>
                     </div>
                 </Suspense>

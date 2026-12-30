@@ -91,7 +91,8 @@
             "change": "Change",
             "newname": "New name",
             "newsecondname": "New second name",
-            "oldpassword": "Old password"
+            "oldpassword": "Old password",
+            "setdefaultimage": "Set default photo"
         },
         "allrightsreserved": "All rights reserved",
         "Terms": "Terms",
@@ -196,7 +197,8 @@
             "change": "Изменить",
             "newname": "Новое имя",
             "newsecondname": "Новая фамилия",
-            "oldpassword": "Старый пароль"
+            "oldpassword": "Старый пароль",
+            "setdefaultimage": "Использовать фотографию по умолчанию"
         },
         "allrightsreserved": "Все права защищены",
         "Terms": "Условия пользования",
