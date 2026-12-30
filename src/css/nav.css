@@ -4,7 +4,9 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    padding: 24px;
+    padding: 12px;
+    padding-left: 24px;
+    padding-right: 24px;
     .nav_buttons{
         justify-self: center;
         width: 100%;
@@ -15,15 +17,15 @@
     }
     .nav_logo{
         justify-self: flex-start;
-        min-width: 30px;
-        height: 30px;
+        min-width: 24px;
+        height: 24px;
         img{
             width: 100%;
             height: 100%;
         }
     }
     .nav_ava{
-        width: 30px;
+        width: 24px;
         justify-self: flex-end;
         img{
             width: 100%;
@@ -36,6 +38,7 @@
         text-align: center;
         margin-left: 15px;
         margin-right: 15px;
+        font-size: 14px;
         :hover{
             box-shadow: none;
         }
@@ -46,7 +49,7 @@
 }
 @media(max-width: 1000px){
     .nav{
-        height: 86px;
+        height: 59px;
     }
     .nav .nav_buttons{
         display: none;

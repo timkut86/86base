@@ -5,7 +5,7 @@ import { useEffect, useState, type ChangeEvent, type FormEvent, Suspense } from 
 import Link from "next/link";
 import { ll } from "../../lib/languages/language";
 
-export default function Changeimage(request: any){
+export default function Changeimage(){
     const [file, setFile] = useState<File| null>(null)
     const [message, setMessage] = useState('')
     const [loading, setLoading] = useState(true)
