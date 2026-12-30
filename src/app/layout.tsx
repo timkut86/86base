@@ -28,7 +28,8 @@ import Footer from "@/functions/footer";
 
 import session_data from "./api/id/session";
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  'use cache: private'
   session_data()
   return (
     <html
