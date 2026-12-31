@@ -13,7 +13,7 @@ export default async function Nav(){
     return(<>
         <nav>
             <div className="nav">
-                <Link href="/" className="nav_logo"><img src="/logos/86base_logo1.svg"/></Link>
+                <Link href="/" className="nav_logo logo"><img src="/logos/86base_logo1.svg"/></Link>
                 <div className="nav_buttons">
                     <Link href="/news" className="nav-btn fw5">{ll.nav1}</Link>
                     <Link href="/services" className="nav-btn fw5">{ll.nav2}</Link>

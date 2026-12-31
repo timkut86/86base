@@ -23,6 +23,7 @@ import "../css/account.css"
 import "../css/alertwindow.css"
 import '../css/aNews.css'
 import "../css/about.css"
+import "../css/twistlogo.css"
 
 import Nav from "@/functions/nav";
 import Loading from "./loading";

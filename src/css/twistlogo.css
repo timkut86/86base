@@ -1,0 +1,12 @@
+.logo:hover{
+    transition: 1s ease-in-out;
+    animation: twist 1s ease-in-out forwards;
+}
+@keyframes twist{
+    from{
+        transform: rotateZ(0);
+    }
+    to{
+        transform: rotateZ(360deg);
+    }
+}
