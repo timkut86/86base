@@ -61,7 +61,20 @@
         }
     }
     #b2{
-        background: none;
+        background: linear-gradient(-45deg, var(--background), rgba(80, 160, 200, 0.5));
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        img{
+            height: 180px;
+            margin-bottom: 24px;
+        }
+        h2{
+            width: 300px;
+            text-align: center;
+            margin-bottom: 24px;
+        }
     }
     #b3{
         background: linear-gradient(-45deg, var(--background), rgba(80, 160, 200, 0.5));
