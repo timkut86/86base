@@ -18,8 +18,15 @@
     font-family: "IBM Plex Mono M";
     src: url('../fonts/IBM_Plex_Mono/IBMPlexMono-Medium.ttf');
 }
+@font-face {
+    font-family: "SpaceMono";
+    src: url('../fonts/Space_Mono/SpaceMono-Bold.ttf');
+}
 *{
     font-family: "Inter";
+}
+.timkut86{
+  font-family: "SpaceMono";
 }
 .ROOM-m{
   font-family: "IBM Plex Mono M";
