@@ -37,7 +37,10 @@ export default async function Personal_info(){
                             <Link className="btn round" href="/account/home"><img src="/icons/light_theme/Arrow Left.svg" className="lt"/><img src="/icons/dark_theme/Arrow Left.svg" className="dt"/></Link>
                             <h2 className="fw5">{ll.apms.b4}</h2>
                         </div>
-                        <p className="fw4">coming soon...</p>
+                        <div className={"admin-" + data.admin}>
+                            <h2 className="fw5 apm_">86base Admin Panel</h2>
+                            <Link href={process.env._86BAP || "http://localhost:1000/"} className="btn apm_ admin-">Open</Link>
+                        </div>
                     </div>
                 </div>
             </div>

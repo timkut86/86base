@@ -65,3 +65,6 @@ input{
 .undln{
     text-decoration: underline;
 }
+.admin-false{
+    display: none;
+}

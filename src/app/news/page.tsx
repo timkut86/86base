@@ -21,7 +21,7 @@ export default async function News() {
                 <div className="section1 home_news">
                     <div className="cards1">
                         {news.map((nn) => (
-                            <div className="card1 home_news" key={nn.id}>{<Card1 title={nn.title} text={nn.text} btn_text={ll.MoreSN} img={nn.image} l={"/news/" + nn.id}></Card1>}</div>
+                            <Card1 title={nn.title} text={nn.text} btn_text={ll.MoreSN} img={nn.image} l={"/news/" + nn.id} key={nn.id}></Card1>
                         ))}
                     </div>
                 </div>

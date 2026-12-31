@@ -6,9 +6,9 @@ export default function Home_services(){
         <div className="section1 home_services">
             <h2 className="fw6">{ll.Services}</h2>
             <div className="cards1">
-                <div className="card1 home_service">{<Card1 title={ll.sSETtitle} text={ll.sSETtext} btn_text={ll.MoreSN} img="/SET_background.png" l="SET"></Card1>}</div>
-                <div className="card1 home_service">{<Card1 title={ll.sRoomtitle} text={ll.sRoomtext} btn_text={ll.MoreSN} img="/Room_background.png" l="Room"></Card1>}</div>
-                <div className="card1 home_service">{<Card1 title={ll.s86BCtitle} text={ll.s86BCtext} btn_text={ll.MoreSN} img="/86BC_background.png" l="86Bcard"></Card1>}</div>
+                <Card1 title={ll.sSETtitle} text={ll.sSETtext} btn_text={ll.MoreSN} img="/SET_background.png" l="/SET" key="s1"></Card1>
+                <Card1 title={ll.sRoomtitle} text={ll.sRoomtext} btn_text={ll.MoreSN} img="/Room_background.png" l="/Room" key="s2"></Card1>
+                <Card1 title={ll.s86BCtitle} text={ll.s86BCtext} btn_text={ll.MoreSN} img="/86BC_background.png" l="/86Bcard" key="s3"></Card1>
             </div>
             <Link className="btn fw6" href="services">{ll.MoreSN}</Link>
         </div>

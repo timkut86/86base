@@ -61,10 +61,16 @@
                 height: 100%;
                 margin-bottom: 8px;
             }
-            button, .btn{
-                justify-self: flex-end;
-                align-self: flex-end;
-            }
+        }
+        .card1:hover{
+            background-color: var(--background);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(9px);
+            cursor: pointer;
+        }
+        .card1:active{
+            filter: brightness(0.7);
+            box-shadow: var(--shadow);
         }
     }
 }

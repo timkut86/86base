@@ -56,7 +56,8 @@ export default async function session_data(){
           recoverycodestatus: result.rows[0].recoverycodestatus,
           recoverycodegeneratedat: result.rows[0].recoverycodegeneratedat,
           ban: result.rows[0].ban,
-          avatar: result.rows[0].avatar
+          avatar: result.rows[0].avatar,
+          admin: result.rows[0].admin
         }
       }
     }
