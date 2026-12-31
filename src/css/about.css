@@ -24,7 +24,7 @@ main.about{
     }
     .wedo{
         width: 100%;
-        height: 300px;
+        padding: 48px;
         display: flex;
         justify-content: center;
         align-items: center;
