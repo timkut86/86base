@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { ll } from "../../lib/languages/language";
 export const metadata: Metadata = {
   title: "86base - " + ll.sitetitle,
-  description: "",
+  description: `A fake "technology company" that provides internet products`,
   icons: {
     icon: '/logos/86base_logo1.svg',
   },
